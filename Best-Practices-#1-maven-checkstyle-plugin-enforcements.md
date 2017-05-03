@@ -1,7 +1,13 @@
+#### Table of contents:
+* Maven Checkstyle Plugin [Homepage](https://maven.apache.org/plugins/maven-checkstyle-plugin/#)
+* [Automatic Coding Best Practices Enforcement](#CodingBP)
 
 
-## **Automatic Coding Best Practices Enforcement**
+***
 
+<a name="CodingBP"/>
+
+Automatic Coding Best Practices Enforcement
 
 * fails if more than 2 exceptions are found (there are 2 warnings that can not be refactored in a decent way)
 * character encoding: UTF-8
